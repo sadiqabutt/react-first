@@ -1,0 +1,169 @@
+/* .main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  font-family: 'Arial', sans-serif;
+}
+
+.card {
+  background-color: lightblue;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+} */
+
+
+/*diloug*/
+/* Background setup */
+/* App.css — Light, Modern & Stylish UI (No :root version) */
+
+/* App.css — Modern, Colorful & Light UI */
+
+
+/* Lightweight & GPU-safe version — works perfectly on Mac */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    #fceff9 0%,
+    #e0f7fa 35%,
+    #fef9e7 70%,
+    #f3e5f5 100%
+  );
+}
+
+/* ---------- Main Container ---------- */
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ---------- Card ---------- */
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Text ---------- */
+.card h1 {
+  font-size: 1.8rem;
+  color: #2b2e4a;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+/* ---------- Button ---------- */
+.btn {
+  background: linear-gradient(90deg, #89f7fe, #66a6ff);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #66a6ff, #89f7fe);
+  transform: scale(1.05);
+}
+
+/* ---------- Counter ---------- */
+.counter {
+  margin-top: 12px;
+  color: #333;
+  background: #e0f7fa;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* ---------- Form ---------- */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.form input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.form input:focus {
+  border-color: #66a6ff;
+  box-shadow: 0 0 10px rgba(102, 166, 255, 0.3);
+}
+
+.form .btn {
+  width: 100%;
+  margin-top: 8px;
+  background: linear-gradient(90deg, #a8edea, #fed6e3);
+  color: #333;
+}
+
+.form .btn:hover {
+  transform: scale(1.03);
+}
+
